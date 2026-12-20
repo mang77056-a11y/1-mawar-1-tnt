@@ -1,0 +1,18 @@
+streamer: NamaMinecraftKamu     # ganti dengan username Java-mu
+win-target: 10
+coin-per-win: 10
+timer-seconds: 5
+floor-target: 10                # jumlah blok per lantai sebelum lantai dianggap selesai
+reset-gift: donat
+reset-after-win: true           # setelah menang, blok yang dipasang direset
+protect-blocks: true            # true = ledakan TNT tidak menghancurkan blok
+tnt-power: 2.0                  # kekuatan ledakan TNT
+gifts:                          # jumlah TNT per 1 hadiah
+  mawar: 1
+  jari hati: 5
+  rosa: 10
+build:                          # diisi otomatis lewat /buildarea
+  floor-height: 10
+  width: 10
+  depth: 10
+  height: 30
